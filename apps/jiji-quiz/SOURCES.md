@@ -45,6 +45,7 @@
 | 39 | カナダ カーニー首相（2026年11月 APEC 深圳） | [カナダ首相府](https://www.pm.gc.ca/en/news/news-releases/2026/11/19/prime-minister-carney-strengthens-economic-partnerships-apec-capping)、[CBC](https://www.cbc.ca/news/politics/carney-putin-apec-ukraine-9.7428573) |
 | 40 | 韓国 李在明大統領（2026年11月18日 習近平主席と会談） | [中国外交部](https://www.mfa.gov.cn/zyxw/202611/t20261118_12061802.shtml)、[外務省 日韓関係](https://www.mofa.go.jp/mofaj/a_o/na/kr/pageit_000001_02681.html) |
 | 41 | インド モディ首相・シンガポール ウォン首相（2026年11月 マニラで会談） | [インド首相府](https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-prime-minister-of-singapore-on-the-sidelines-of-the-asean-summit-in-manila/)、[シンガポール首相府](https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-to-visit-the-peoples-republic-of-china-nov-2026/) |
+| 42 | 「書道」ユネスコ無形文化遺産に登録決定（2026年12月1日、中国・厦門の第21回政府間委員会、全会一致、日本24件目。前回は2024年「伝統的酒造り」。2024年3月の提案は見送り、2025年3月に再提案。評価機関の記載勧告は11月5日〈日本時間〉） | [外務省 報道発表](https://www.mofa.go.jp/mofaj/press/release/press6_000722.html)、[日本経済新聞](https://www.nikkei.com/article/DGXZQOUD253KU0V21C26A1000000/)、[産経新聞（Yahoo!ニュース）](https://news.yahoo.co.jp/articles/c955ef973f9f3a17f29dfee3832afcd4fcd2d875)、[文化庁 令和6年度提案候補の選定](https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94177601.html)（各ページはこの環境から開けず、検索結果の要約で確認） |
 
 ## 出題しなかったもの（未確認）
 
