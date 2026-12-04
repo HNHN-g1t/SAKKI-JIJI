@@ -1,4 +1,4 @@
-"""公開用フォルダ _site/ を組み立てる（GitHub Pages と Vercel の共通ビルド）。
+"""公開用フォルダ _site/ を組み立てる（Vercel の公開用ビルド。GitHub Actions のチェックでも使う）。
 
 使い方:  python3 tools/build_site.py   （Windows は py -3）
 アプリを増やしたら APPS に1行足す。

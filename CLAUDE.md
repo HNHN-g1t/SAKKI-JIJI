@@ -9,9 +9,9 @@
 - 入口: https://sakki-jiji.vercel.app/
 - 時事ニュースクイズ: https://sakki-jiji.vercel.app/jiji-quiz/
 
-予備に GitHub Pages（https://hnhn-g1t.github.io/SAKKI-JIJI/）。
+GitHub Pages は使わない（2026-12-04 にやめた。設定を持ち主に頼むほどの価値がないため）。
 
-main に push すると、Vercel（`vercel.json`）と GitHub Actions（`.github/workflows/pages.yml`）の両方が `tools/build_site.py` でビルドして公開する（1〜2分）。
+main に push すると、Vercel（`vercel.json`）が `tools/build_site.py` でビルドして公開する（1〜2分）。GitHub Actions（`.github/workflows/check.yml`）は、ビルドできるかとビルド忘れだけを確かめる。
 
 **コミットの作者は必ず `HNHN <821yas@gmail.com>` にする**（`git config user.name HNHN` / `git config user.email 821yas@gmail.com`）。Vercel の無料プランは、Vercel アカウントにいない作者のコミットを公開しない（数秒で failure になる）。
 
@@ -34,7 +34,7 @@ main に push すると、Vercel（`vercel.json`）と GitHub Actions（`.github
   py -3 apps/jiji-quiz/tools/build.py
   ```
 
-- ビルドした `index.html` も必ずコミットする。忘れると Actions の「ビルド忘れチェック」で公開が止まる
+- ビルドした `index.html` も必ずコミットする。忘れると Actions の「ビルド忘れチェック」が失敗する
 - 検証: ビルド → ブラウザで 375px 幅で開き、横にはみ出さないこと・1コース最後まで解けること・コンソールエラーなし
 - 記録は localStorage の `sakki-jiji-v1`（コースごとの最高点・問題ごとの正誤）
 
